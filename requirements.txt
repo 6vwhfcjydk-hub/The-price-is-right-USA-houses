@@ -1,0 +1,21 @@
+# Models (pinned: the saved model files were created with these versions)
+xgboost==3.4.1
+scikit-learn==1.9.1
+catboost
+
+# Data handling
+pandas
+numpy
+joblib
+
+# Analysis notebooks
+pingouin
+matplotlib
+seaborn
+jupyter
+
+# API and web app
+fastapi
+uvicorn
+streamlit
+requests
